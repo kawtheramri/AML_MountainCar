@@ -1,0 +1,12 @@
+{
+  "n_pos": 30,
+  "n_vel": 30,
+  "n_episodes": 450000,
+  "alpha_start": 0.2,
+  "alpha_min": 0.0005,
+  "alpha_decay": 0.9999852063698044,
+  "eps_start": 1.0,
+  "eps_min": 0.01,
+  "eps_decay": 0.9999863551443927,
+  "gamma": 0.99
+}
